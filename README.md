@@ -85,7 +85,8 @@ philosophy:     "build apps that solve local problems with global standards"
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OrangUwU&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OrangUwU&theme=tokyonight" height="175" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=OrangUwU&theme=tokyonight&utcOffset=7" height="175" alt="Productive Time" />
 </p>
 
 <br/>
