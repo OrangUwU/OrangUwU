@@ -9,6 +9,9 @@
     </a>
     <img src="https://img.shields.io/badge/focus-Mobile%20%7C%20GIS%20%7C%20Fullstack-0ea5e9?style=flat-square" />
     <img src="https://img.shields.io/badge/location-Banyuwangi%2C%20ID-64748b?style=flat-square" />
+    <a href="https://portopek.vercel.app">
+      <img src="https://img.shields.io/badge/portfolio-portopek.vercel.app-0284c7?style=flat-square&logo=vercel&logoColor=white" />
+    </a>
   </p>
 
 </div>
@@ -21,45 +24,10 @@ workflow:       "vibecoder — rapid prototyping, clean architecture, ship fast"
 current_quests:
   - "IJEN-CARE (Geotourism Real-time Ride-Hailing Platform)"
   - "Smart-Node Logistics (GIS Routing & Dynamic VRP Optimization)"
+  - "3D Interactive Web Portfolio (Dark-Tech Motion Experience)"
 stack:
   mobile:       ["React Native", "Expo"]
   spatial:      ["Mapbox GL", "Geospatial Distance Matrix & VRP"]
   backend:      ["Node.js", "Express.js", "Socket.io", "SQLite"]
 tools:          ["Cursor", "VS Code", "macOS", "Figma", "Git"]
 philosophy:     "build apps that solve local problems with global standards"
-```
-
-<div align="center">
-
-`~/usr/bin/stack`
-
-<br/>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,sqlite,python,git,figma,apple,vscode" />
-</p>
-
----
-
-### `~/featured-projects`
-
-| Project | Tech Stack | Highlights |
-| :--- | :--- | :--- |
-| **IJEN-CARE** | `React Native` `Mapbox GL` `Socket.io` | Platform ride-hailing & pariwisata real-time untuk kawasan Geopark Ijen. |
-| **Smart-Node Logistics** | `Node.js` `GIS / DVRP` `WhatsApp API` | Sistem optimasi logistik dinamis berbasis kluster rumah dan pelaporan sensor warga. |
-
-<br/>
-
-### `~/github-activity`
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=OrangUwU&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=94a3b8&icon_color=38bdf8" height="150" alt="Stats Card" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=OrangUwU&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=94a3b8" height="150" alt="Top Langs" />
-</p>
-
-<br/>
-
-<!-- Footer aesthetic line -->
-<sub><i>"Talk is cheap. Show me the code." — Linus Torvalds</i></sub>
-
-</div>
